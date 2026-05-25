@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">WaterOk</string>
+    <string name="notif_channel_name">Hydration</string>
+    <string name="notif_channel_desc">Keeps the hydration lock service running.</string>
+    <string name="notif_running_title">Hydration guard active</string>
+    <string name="notif_running_text">Phone will lock until you drink water.</string>
+    <string name="time_to_drink">Time to drink water</string>
+    <string name="verify_with_photo">Show me a glass or bottle of water</string>
+    <string name="take_photo">Take a photo</string>
+    <string name="retry">Try again</string>
+    <string name="no_water_detected">I didn\'t see any water there.</string>
+</resources>

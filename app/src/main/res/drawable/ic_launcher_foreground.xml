@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Adaptive-icon foreground.
+
+    Launchers parallax-zoom the foreground inside the 108dp canvas, so a
+    full-bleed image looks stretched and edge-cropped. Wrapping ok.png in an
+    18dp inset keeps the visible art inside the central 72dp safe zone.
+-->
+<inset xmlns:android="http://schemas.android.com/apk/res/android"
+    android:drawable="@drawable/ok"
+    android:inset="18dp" />

@@ -1,0 +1,29 @@
+# Gradle files and build directory
+.gradle/
+build/
+/*/build/
+
+# IntelliJ IDEA project files
+.idea/
+*.iml
+
+# Local configuration file (sdk path, etc)
+local.properties
+
+# Log files
+*.log
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Android Studio captures and external builds
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Signing files and build outputs
+*.apk
+*.aab
+*.jks
+*.keystore
